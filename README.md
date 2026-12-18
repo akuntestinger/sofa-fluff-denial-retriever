@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/akuntestinger/sofa-fluff-denial-retriever/rank.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
 [![reward](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/akuntestinger/sofa-fluff-denial-retriever/reward.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
 
-A proud golden retriever enthroned on exploded sofa-cushion fluff, wearing a fluff moustache and crown, side-eyeing the viewer: "What sofa?" A flat editorial cartoon drawn programmatically with PIL — deterministic, supersampled, no image assets.
+A proud golden retriever enthroned on exploded sofa-cushion fluff, wearing a fluff moustache and crown, side-eyeing the viewer: "What sofa?" A flat editorial cartoon drawn programmatically with the Python standard library only — deterministic, no image assets, no third-party packages.
 
 ## Run it
 
@@ -12,7 +12,7 @@ A proud golden retriever enthroned on exploded sofa-cushion fluff, wearing a flu
 python3 main.py
 ```
 
-Writes a 1024x1024 PNG to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png`). Requires Pillow; no network access.
+Writes a 1024x1024 PNG to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png` when that is set).
 
 ## License
 
